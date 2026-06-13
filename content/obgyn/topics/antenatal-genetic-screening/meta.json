@@ -1,0 +1,13 @@
+{
+  "slug": "antenatal-genetic-screening",
+  "title": "Antenatal Genetic Screening",
+  "category": "obstetrics",
+  "sourcePdf": "Antenatal Genetic Screening.pdf",
+  "uworldTopic": "Obstetrics",
+  "omeLesson": "OB/GYN: Antenatal Genetic Screening",
+  "ankiTags": [
+    "#OME::OB_GYN_antenatal_genetic_screening",
+    "#UWorld::Step2::Obstetrics"
+  ],
+  "status": "seeded"
+}

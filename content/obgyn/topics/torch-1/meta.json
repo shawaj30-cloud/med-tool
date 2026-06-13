@@ -1,0 +1,13 @@
+{
+  "slug": "torch-1",
+  "title": "TORCH 1",
+  "category": "gynecology",
+  "sourcePdf": "TORCH 1.pdf",
+  "uworldTopic": "Gynecology",
+  "omeLesson": "OB/GYN: TORCH 1",
+  "ankiTags": [
+    "#OME::OB_GYN_torch_1",
+    "#UWorld::Step2::Gynecology"
+  ],
+  "status": "seeded"
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "urinary-incontinence",
+  "title": "Urinary Incontinence",
+  "category": "gynecology",
+  "sourcePdf": "Urinary Incontinence.pdf",
+  "uworldTopic": "Gynecology",
+  "omeLesson": "OB/GYN: Urinary Incontinence",
+  "ankiTags": [
+    "#OME::OB_GYN_urinary_incontinence",
+    "#UWorld::Step2::Gynecology"
+  ],
+  "status": "seeded"
+}

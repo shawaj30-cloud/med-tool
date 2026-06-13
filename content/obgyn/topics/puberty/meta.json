@@ -1,0 +1,13 @@
+{
+  "slug": "puberty",
+  "title": "Puberty",
+  "category": "gynecology",
+  "sourcePdf": "Puberty.pdf",
+  "uworldTopic": "Gynecology",
+  "omeLesson": "OB/GYN: Puberty",
+  "ankiTags": [
+    "#OME::OB_GYN_puberty",
+    "#UWorld::Step2::Gynecology"
+  ],
+  "status": "seeded"
+}

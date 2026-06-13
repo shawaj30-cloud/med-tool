@@ -1,0 +1,13 @@
+{
+  "slug": "ovarian-cancer",
+  "title": "Ovarian Cancer",
+  "category": "gynecology",
+  "sourcePdf": "Ovarian Cancer.pdf",
+  "uworldTopic": "Gynecology",
+  "omeLesson": "OB/GYN: Ovarian Cancer",
+  "ankiTags": [
+    "#OME::OB_GYN_ovarian_cancer",
+    "#UWorld::Step2::Gynecology"
+  ],
+  "status": "seeded"
+}

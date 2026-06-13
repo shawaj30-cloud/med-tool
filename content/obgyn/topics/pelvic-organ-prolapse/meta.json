@@ -1,0 +1,13 @@
+{
+  "slug": "pelvic-organ-prolapse",
+  "title": "Pelvic Organ Prolapse",
+  "category": "gynecology",
+  "sourcePdf": "Pelvic Organ Prolapse.pdf",
+  "uworldTopic": "Gynecology",
+  "omeLesson": "OB/GYN: Pelvic Organ Prolapse",
+  "ankiTags": [
+    "#OME::OB_GYN_pelvic_organ_prolapse",
+    "#UWorld::Step2::Gynecology"
+  ],
+  "status": "seeded"
+}

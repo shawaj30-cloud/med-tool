@@ -1,0 +1,13 @@
+{
+  "slug": "ectopic-pregnancy",
+  "title": "Ectopic Pregnancy",
+  "category": "obstetrics",
+  "sourcePdf": "Ectopic Pregnancy.pdf",
+  "uworldTopic": "Obstetrics",
+  "omeLesson": "OB/GYN: Ectopic Pregnancy",
+  "ankiTags": [
+    "#OME::OB_GYN_ectopic_pregnancy",
+    "#UWorld::Step2::Obstetrics"
+  ],
+  "status": "seeded"
+}

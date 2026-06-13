@@ -1,0 +1,490 @@
+{
+  "specialty": "OB/GYN",
+  "version": 1,
+  "description": "Canonical topic catalog for OBGYN rotation. Med Ed pre-reading PDFs are primary sources.",
+  "sourceDirectory": "Med Ed - OBGYN Pre-Reading",
+  "topicCount": 37,
+  "topics": [
+    {
+      "slug": "adnexal-masses",
+      "title": "Adnexal Masses",
+      "category": "gynecology",
+      "sourcePdf": "Adnexal Masses.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Adnexal Masses",
+      "ankiTags": [
+        "#OME::OB_GYN_adnexal_masses",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "alloimmunization",
+      "title": "Alloimmunization",
+      "category": "obstetrics",
+      "sourcePdf": "Alloimmunization.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Alloimmunization",
+      "ankiTags": [
+        "#OME::OB_GYN_alloimmunization",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "antenatal-genetic-screening",
+      "title": "Antenatal Genetic Screening",
+      "category": "obstetrics",
+      "sourcePdf": "Antenatal Genetic Screening.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Antenatal Genetic Screening",
+      "ankiTags": [
+        "#OME::OB_GYN_antenatal_genetic_screening",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "antenatal-testing-and-intrapartum-surveillance",
+      "title": "Antenatal Testing and Intrapartum Surveillance",
+      "category": "obstetrics",
+      "sourcePdf": "Antenatal Testing and Intrapartum Surveillance.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Antenatal Testing and Intrapartum Surveillance",
+      "ankiTags": [
+        "#OME::OB_GYN_antenatal_testing_and_intrapartum_surveillance",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "benign-adnexal-masses",
+      "title": "Benign Adnexal Masses",
+      "category": "gynecology",
+      "sourcePdf": "Benign Adnexal Masses.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Benign Adnexal Masses",
+      "ankiTags": [
+        "#OME::OB_GYN_benign_adnexal_masses",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "contraception",
+      "title": "Contraception",
+      "category": "gynecology",
+      "sourcePdf": "Contraception.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Contraception",
+      "ankiTags": [
+        "#OME::OB_GYN_contraception",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "diabetes-in-pregnancy",
+      "title": "Diabetes in Pregnancy",
+      "category": "obstetrics",
+      "sourcePdf": "Diabetes in Pregnancy.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Diabetes in Pregnancy",
+      "ankiTags": [
+        "#OME::OB_GYN_diabetes_in_pregnancy",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "ectopic-pregnancy",
+      "title": "Ectopic Pregnancy",
+      "category": "obstetrics",
+      "sourcePdf": "Ectopic Pregnancy.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Ectopic Pregnancy",
+      "ankiTags": [
+        "#OME::OB_GYN_ectopic_pregnancy",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "female-pelvic-anatomy",
+      "title": "Female Pelvic Anatomy",
+      "category": "gynecology",
+      "sourcePdf": "Female Pelvic Anatomy.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Female Pelvic Anatomy",
+      "ankiTags": [
+        "#OME::OB_GYN_female_pelvic_anatomy",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "gestational-trophoblastic-disease",
+      "title": "Gestational Trophoblastic Disease",
+      "category": "obstetrics",
+      "sourcePdf": "Gestational Trophoblastic Disease.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Gestational Trophoblastic Disease",
+      "ankiTags": [
+        "#OME::OB_GYN_gestational_trophoblastic_disease",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "gynecological-infections",
+      "title": "Gynecological Infections",
+      "category": "gynecology",
+      "sourcePdf": "Gynecological Infections.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Gynecological Infections",
+      "ankiTags": [
+        "#OME::OB_GYN_gynecological_infections",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "hypertension-and-the-eclampsia-spectrum",
+      "title": "Hypertension and the Eclampsia Spectrum",
+      "category": "obstetrics",
+      "sourcePdf": "Hypertension and the Eclampsia Spectrum.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Hypertension and the Eclampsia Spectrum",
+      "ankiTags": [
+        "#OME::OB_GYN_hypertension_and_the_eclampsia_spectrum",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "infertile-couple",
+      "title": "Infertile Couple",
+      "category": "gynecology",
+      "sourcePdf": "Infertile Couple.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Infertile Couple",
+      "ankiTags": [
+        "#OME::OB_GYN_infertile_couple",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "medical-diseases-and-teratogens",
+      "title": "Medical Diseases and Teratogens",
+      "category": "obstetrics",
+      "sourcePdf": "Medical Diseases and Teratogens.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Medical Diseases and Teratogens",
+      "ankiTags": [
+        "#OME::OB_GYN_medical_diseases_and_teratogens",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "menopause",
+      "title": "Menopause",
+      "category": "gynecology",
+      "sourcePdf": "Menopause.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Menopause",
+      "ankiTags": [
+        "#OME::OB_GYN_menopause",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "multifetal-gestation",
+      "title": "Multifetal Gestation",
+      "category": "obstetrics",
+      "sourcePdf": "Multifetal Gestation.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Multifetal Gestation",
+      "ankiTags": [
+        "#OME::OB_GYN_multifetal_gestation",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "normal-labor-and-delivery",
+      "title": "Normal Labor and Delivery",
+      "category": "obstetrics",
+      "sourcePdf": "Normal Labor and Delivery.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Normal Labor and Delivery",
+      "ankiTags": [
+        "#OME::OB_GYN_normal_labor_and_delivery",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "obgyn-molar-pregnanct",
+      "title": "OBGYN Molar Pregnanct",
+      "category": "obstetrics",
+      "sourcePdf": "OBGYN Molar Pregnanct.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: OBGYN Molar Pregnanct",
+      "ankiTags": [
+        "#OME::OB_GYN_obgyn_molar_pregnanct",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "obsetrical-operations",
+      "title": "Obsetrical Operations",
+      "category": "gynecology",
+      "sourcePdf": "Obsetrical Operations.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Obsetrical Operations",
+      "ankiTags": [
+        "#OME::OB_GYN_obsetrical_operations",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "ovarian-cancer",
+      "title": "Ovarian Cancer",
+      "category": "gynecology",
+      "sourcePdf": "Ovarian Cancer.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Ovarian Cancer",
+      "ankiTags": [
+        "#OME::OB_GYN_ovarian_cancer",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "overview-of-cancers",
+      "title": "Overview of Cancers",
+      "category": "gynecology",
+      "sourcePdf": "Overview of Cancers.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Overview of Cancers",
+      "ankiTags": [
+        "#OME::OB_GYN_overview_of_cancers",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "pcos-and-hyperandrogenism",
+      "title": "PCOS and Hyperandrogenism",
+      "category": "gynecology",
+      "sourcePdf": "PCOS and Hyperandrogenism.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: PCOS and Hyperandrogenism",
+      "ankiTags": [
+        "#OME::OB_GYN_pcos_and_hyperandrogenism",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "pelvic-organ-prolapse",
+      "title": "Pelvic Organ Prolapse",
+      "category": "gynecology",
+      "sourcePdf": "Pelvic Organ Prolapse.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Pelvic Organ Prolapse",
+      "ankiTags": [
+        "#OME::OB_GYN_pelvic_organ_prolapse",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "physiology-of-pregnancy",
+      "title": "Physiology of Pregnancy",
+      "category": "obstetrics",
+      "sourcePdf": "Physiology of Pregnancy.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Physiology of Pregnancy",
+      "ankiTags": [
+        "#OME::OB_GYN_physiology_of_pregnancy",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "postpartum-hemorrhage",
+      "title": "Postpartum Hemorrhage",
+      "category": "obstetrics",
+      "sourcePdf": "Postpartum Hemorrhage.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Postpartum Hemorrhage",
+      "ankiTags": [
+        "#OME::OB_GYN_postpartum_hemorrhage",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "pre-and-post-term-complications-of-pregnancy",
+      "title": "Pre- and Post-Term Complications of Pregnancy",
+      "category": "obstetrics",
+      "sourcePdf": "Pre- and Post-Term Complications of Pregnancy.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Pre- and Post-Term Complications of Pregnancy",
+      "ankiTags": [
+        "#OME::OB_GYN_pre_and_post_term_complications_of_pregnancy",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "preconception-counseling-and-routine-prenatal-care",
+      "title": "Preconception Counseling and Routine Prenatal Care",
+      "category": "obstetrics",
+      "sourcePdf": "Preconception Counseling and Routine Prenatal Care.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Preconception Counseling and Routine Prenatal Care",
+      "ankiTags": [
+        "#OME::OB_GYN_preconception_counseling_and_routine_prenatal_care",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "primary-amenorrhea",
+      "title": "Primary Amenorrhea",
+      "category": "gynecology",
+      "sourcePdf": "Primary Amenorrhea.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Primary Amenorrhea",
+      "ankiTags": [
+        "#OME::OB_GYN_primary_amenorrhea",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "protraction-and-arrest-of-labor",
+      "title": "Protraction and Arrest of Labor",
+      "category": "obstetrics",
+      "sourcePdf": "Protraction and Arrest of Labor.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Protraction and Arrest of Labor",
+      "ankiTags": [
+        "#OME::OB_GYN_protraction_and_arrest_of_labor",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "puberty",
+      "title": "Puberty",
+      "category": "gynecology",
+      "sourcePdf": "Puberty.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Puberty",
+      "ankiTags": [
+        "#OME::OB_GYN_puberty",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "secondary-amenorrhea",
+      "title": "Secondary Amenorrhea",
+      "category": "gynecology",
+      "sourcePdf": "Secondary Amenorrhea.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Secondary Amenorrhea",
+      "ankiTags": [
+        "#OME::OB_GYN_secondary_amenorrhea",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "spontaneous-and-induced-abortions",
+      "title": "Spontaneous and Induced Abortions",
+      "category": "obstetrics",
+      "sourcePdf": "Spontaneous and Induced Abortions.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Spontaneous and Induced Abortions",
+      "ankiTags": [
+        "#OME::OB_GYN_spontaneous_and_induced_abortions",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "torch-1",
+      "title": "TORCH 1",
+      "category": "gynecology",
+      "sourcePdf": "TORCH 1.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: TORCH 1",
+      "ankiTags": [
+        "#OME::OB_GYN_torch_1",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "torch-2",
+      "title": "TORCH 2",
+      "category": "gynecology",
+      "sourcePdf": "TORCH 2.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: TORCH 2",
+      "ankiTags": [
+        "#OME::OB_GYN_torch_2",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "third-trimester-bleeding",
+      "title": "Third Trimester Bleeding",
+      "category": "obstetrics",
+      "sourcePdf": "Third Trimester Bleeding.pdf",
+      "uworldTopic": "Obstetrics",
+      "omeLesson": "OB/GYN: Third Trimester Bleeding",
+      "ankiTags": [
+        "#OME::OB_GYN_third_trimester_bleeding",
+        "#UWorld::Step2::Obstetrics"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "urinary-incontinence",
+      "title": "Urinary Incontinence",
+      "category": "gynecology",
+      "sourcePdf": "Urinary Incontinence.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Urinary Incontinence",
+      "ankiTags": [
+        "#OME::OB_GYN_urinary_incontinence",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    },
+    {
+      "slug": "vaginal-and-vulvar-cancers",
+      "title": "Vaginal and Vulvar Cancers",
+      "category": "gynecology",
+      "sourcePdf": "Vaginal and Vulvar Cancers.pdf",
+      "uworldTopic": "Gynecology",
+      "omeLesson": "OB/GYN: Vaginal and Vulvar Cancers",
+      "ankiTags": [
+        "#OME::OB_GYN_vaginal_and_vulvar_cancers",
+        "#UWorld::Step2::Gynecology"
+      ],
+      "status": "seeded"
+    }
+  ]
+}

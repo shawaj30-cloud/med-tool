@@ -1,0 +1,13 @@
+{
+  "slug": "contraception",
+  "title": "Contraception",
+  "category": "gynecology",
+  "sourcePdf": "Contraception.pdf",
+  "uworldTopic": "Gynecology",
+  "omeLesson": "OB/GYN: Contraception",
+  "ankiTags": [
+    "#OME::OB_GYN_contraception",
+    "#UWorld::Step2::Gynecology"
+  ],
+  "status": "seeded"
+}

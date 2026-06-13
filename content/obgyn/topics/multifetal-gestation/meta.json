@@ -1,0 +1,13 @@
+{
+  "slug": "multifetal-gestation",
+  "title": "Multifetal Gestation",
+  "category": "obstetrics",
+  "sourcePdf": "Multifetal Gestation.pdf",
+  "uworldTopic": "Obstetrics",
+  "omeLesson": "OB/GYN: Multifetal Gestation",
+  "ankiTags": [
+    "#OME::OB_GYN_multifetal_gestation",
+    "#UWorld::Step2::Obstetrics"
+  ],
+  "status": "seeded"
+}

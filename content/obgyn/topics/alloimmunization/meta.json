@@ -1,0 +1,13 @@
+{
+  "slug": "alloimmunization",
+  "title": "Alloimmunization",
+  "category": "obstetrics",
+  "sourcePdf": "Alloimmunization.pdf",
+  "uworldTopic": "Obstetrics",
+  "omeLesson": "OB/GYN: Alloimmunization",
+  "ankiTags": [
+    "#OME::OB_GYN_alloimmunization",
+    "#UWorld::Step2::Obstetrics"
+  ],
+  "status": "seeded"
+}

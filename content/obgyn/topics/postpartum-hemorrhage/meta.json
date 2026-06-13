@@ -1,0 +1,13 @@
+{
+  "slug": "postpartum-hemorrhage",
+  "title": "Postpartum Hemorrhage",
+  "category": "obstetrics",
+  "sourcePdf": "Postpartum Hemorrhage.pdf",
+  "uworldTopic": "Obstetrics",
+  "omeLesson": "OB/GYN: Postpartum Hemorrhage",
+  "ankiTags": [
+    "#OME::OB_GYN_postpartum_hemorrhage",
+    "#UWorld::Step2::Obstetrics"
+  ],
+  "status": "seeded"
+}

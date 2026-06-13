@@ -1,0 +1,13 @@
+{
+  "slug": "menopause",
+  "title": "Menopause",
+  "category": "gynecology",
+  "sourcePdf": "Menopause.pdf",
+  "uworldTopic": "Gynecology",
+  "omeLesson": "OB/GYN: Menopause",
+  "ankiTags": [
+    "#OME::OB_GYN_menopause",
+    "#UWorld::Step2::Gynecology"
+  ],
+  "status": "seeded"
+}
