@@ -66,8 +66,13 @@ export default function SettingsPage() {
             className="input"
             value={quizSheetUrl}
             onChange={(e) => setQuizSheetUrl(e.target.value)}
-            placeholder="https://docs.google.com/spreadsheets/d/..."
+            placeholder="https://docs.google.com/spreadsheets/d/...?gid=..."
           />
+          {!quizSheetUrl.includes("gid=") && quizSheetUrl.includes("spreadsheets") && (
+            <p className="text-xs text-amber-700 mt-1">
+              Multi-tab sheet detected — open the <strong>Mistake Log</strong> tab and paste that URL (must include <code className="bg-amber-50 px-1 rounded">gid=</code>).
+            </p>
+          )}
         </div>
         <button type="button" className="btn btn-primary" onClick={save} disabled={!rotationId}>
           {saved ? "Saved!" : "Save quiz sheet link"}
